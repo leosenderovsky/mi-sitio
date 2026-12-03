@@ -226,7 +226,7 @@ export function Home() {
                 name: "¿Qué servicios de edición de video ofrecés?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Ofrezco edición de video profesional para documentales, spots publicitarios, institucionales, reels para redes sociales y contenido para medios de comunicación. Trabajé con Infobae, LN+, NBA LATAM y Twitch LATAM, entre otros.",
+                  text: "Ofrezco edición de video profesional para documentales, spots publicitarios, institucionales, reels para redes sociales y contenido para medios de comunicación. Actualmente trabajo en Infobae y Neewz.ai; antes trabajé con LN+, NBA LATAM y Twitch LATAM, entre otros.",
                 },
               },
               {
@@ -815,8 +815,7 @@ export function Home() {
                     }}
                   >
                     Como editor de video senior, con casi veinte años de
-                    trayectoria, trabajé con clientes y medios de referencia
-                    como{" "}
+                    trayectoria, trabajé en medios y productoras como{" "}
                     <a
                       href="https://www.infobae.com"
                       target="_blank"
@@ -824,18 +823,26 @@ export function Home() {
                       className="text-[#19D3FF] hover:underline"
                     >
                       Infobae
-                    </a>
-                    ,{" "}
+                    </a>{" "}
+                    y{" "}
+                    <a
+                      href="https://neewz.ai/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#19D3FF] hover:underline"
+                    >
+                      Neewz.ai
+                    </a>{" "}
+                    (mis dos trabajos actuales),{" "}
                     <a
                       href="https://www.lanacion.com.ar"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-[#19D3FF] hover:underline"
                     >
-                      La Nación
+                      LN+
                     </a>
-                    , LN+, NBA LATAM, Twitch LATAM, Fórmula E, entre otros, y
-                    para productoras como{" "}
+                    {" "}/{" "}
                     <a
                       href="https://www.frame.com.ar/"
                       target="_blank"
@@ -853,7 +860,9 @@ export function Home() {
                     >
                       Cactus Cine
                     </a>{" "}
-                    y{" "}
+                    (luego también cliente freelance), Kino Bovio, Film&amp;Co, Estudio
+                    MW y Digikol, y como freelance para clientes como NBA LATAM, Geek
+                    Lounge (promos para Twitch LATAM), Lemos Films (promo de Fórmula E) y{" "}
                     <a
                       href="https://www.kuarzocontent.com/"
                       target="_blank"

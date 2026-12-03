@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 // Usarlo en App.tsx o en el layout raíz
 
 export function SchemaGlobal() {
-  const dateModified = "2026-06-18";
+  const dateModified = "2026-12-02";
 
   const person = {
     "@context": "https://schema.org",
@@ -85,11 +85,16 @@ export function SchemaGlobal() {
       inLanguage: "es-AR",
       author: { "@id": "https://leosenderovsky.com.ar/#person" },
     },
-    affiliation: [
+    worksFor: [
       {
         "@type": "Organization",
         name: "Infobae",
         url: "https://www.infobae.com",
+      },
+      {
+        "@type": "Organization",
+        name: "Neewz.ai",
+        url: "https://neewz.ai/",
       },
     ],
   };
@@ -117,7 +122,7 @@ export function SchemaGlobal() {
     url: "https://leosenderovsky.com.ar",
     image: "https://leosenderovsky.com.ar/assets/img/og-social-preview.webp",
     description:
-      "Servicios freelance de ediciÃ³n de video, guiÃ³n, consultorÃ­a narrativa, docencia de cine, desarrollo web Frontend e inteligencia artificial aplicada al audiovisual.",
+      "Servicios freelance de edición de video, guión, consultoría narrativa, docencia de cine, desarrollo web Frontend e inteligencia artificial aplicada al audiovisual.",
     founder: { "@id": "https://leosenderovsky.com.ar/#person" },
     areaServed: [
       { "@type": "Country", name: "Argentina" },

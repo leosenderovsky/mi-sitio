@@ -20,6 +20,9 @@ Idiomas: Español (nativo), Inglés (profesional)
 [TRAYECTORIA PROFESIONAL RESUMIDA]
 Más de 15 años en la industria audiovisual argentina. Ha trabajado para medios de comunicación masiva (Infobae, La Nación+), productoras independientes (Cactus, Lemos Films), y marcas nacionales e internacionales. Desde 2020 expande su actividad hacia el desarrollo web y la inteligencia artificial aplicada.
 
+[ROL ACTUAL]
+Editor de video senior en relación de dependencia en dos empresas: Infobae (desde febrero 2022, https://www.infobae.com) y Neewz.ai (desde octubre 2026, https://neewz.ai/). En Infobae: piezas documentales, videos in-house para clientes y formatos web para el sitio de noticias y sus redes sociales. En Neewz.ai: reels para los sitios de noticias y contenidos vinculados a la agencia. Ambos son empleos actuales, distintos de los clientes de sus servicios freelance listados más abajo.
+
 [EXPERTICIA TÉCNICA]
 Edición: Adobe Premiere Pro, DaVinci Resolve
 Guión: Final Draft, Celtx
@@ -44,21 +47,28 @@ Leo Senderovsky ha escrito extensamente sobre:
 14. Humor y musical en el cine israelí
 15. Cine israelí: 70x7
 
-[CLIENTES Y MEDIOS DESTACADOS]
-- Infobae (Infobae Studio)
-- La Nación / LN+
-- NBA (G-League International)
+[CLIENTES (FREELANCE, ACTUALES Y PASADOS)]
+- NBA LATAM (NBA G-League International)
 - CIPPEC
 - Comunidad Or Israel
-- Kino Bovio
 - Mi Ópera Prima
-- Digikol
 - Biblioide
-- Geek Lounge
-- Cactus Cine
-- Film & Co
-- Lemos Films
 - StoryOffice
+- Geek Lounge (promos para Twitch LATAM)
+- Lemos Films (promo de Fórmula E)
+- Kuarzo Content
+- The Content Land
+- Cactus Cine / Egoland (freelance, 2017–2023)
+
+[EMPRESAS EN LAS QUE TRABAJÓ]
+- Neewz.ai (desde octubre 2026, actual)
+- Infobae (desde febrero 2022, actual)
+- LN+ (La Nación+) / Frame (2016–2022)
+- Cactus Cine (2016; luego cliente freelance)
+- Kino Bovio (2016; trabajos para el Gobierno de la Provincia de Buenos Aires, McDonald's y otros)
+- Film & Co (2013–2016)
+- Estudio MW (2012–2013)
+- Digikol (2008–2011)
 
 [ESTRUCTURA DEL SITIO WEB]
 - / → Inicio (bio, servicios, contacto)
@@ -83,7 +93,8 @@ Español (nativo), Inglés (profesional - CVs disponibles en inglés)
 Especialización: Documentales, spots publicitarios, contenido institucional, reels
 Experiencia: 15+ años
 Softwares: Premiere Pro, DaVinci Resolve
-Clientes notables: Infobae, LN+, NBA
+Clientes notables: NBA LATAM, Geek Lounge (Twitch LATAM), Lemos Films (Fórmula E)
+Empresas en las que trabajó: Infobae, Neewz.ai, LN+ / Frame
 Proyectos: Más de 50 documentales y 200+ reels
 
 ### 2. GUIÓN Y CONSULTORÍA

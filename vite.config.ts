@@ -7,11 +7,24 @@ import prerender from '@prerenderer/rollup-plugin'
 
 const prerenderRoutes = [
   '/audiovisual/edicion',
+  '/audiovisual/edicion/experiencia',
   '/audiovisual/guion',
+  '/audiovisual/guion/experiencia',
   '/audiovisual/docencia',
+  '/audiovisual/docencia/experiencia',
   '/audiovisual/critica',
+  '/audiovisual/critica/experiencia',
   '/web',
+  '/web/experiencia',
   '/ia',
+  // OPCIONAL (misma causa, mismo efecto): resto de subrutas de sección que
+  // hoy caen al fallback SPA con canonical a la home. Descomentar si se quiere:
+  // '/audiovisual/edicion/portfolio/videos',
+  // '/audiovisual/edicion/portfolio/reels',
+  // '/audiovisual/guion/portfolio',
+  // '/audiovisual/guion/consultoria',
+  // '/audiovisual/docencia/entrevistas',
+  // '/ia/portfolio',
 ]
 
 // Prerender es best-effort: si Puppeteer no puede lanzar Chromium

@@ -51,13 +51,14 @@ export function Edicion() {
         name="Edición de Video — Portfolio | Leo Senderovsky"
         description="Portfolio de edición de video de Leo Senderovsky. Editor audiovisual senior con casi veinte años de experiencia en documentales, spots y contenido para Infobae, LN+ y NBA LATAM."
         url="https://leosenderovsky.com.ar/audiovisual/edicion"
+        dateModified="2026-12-02"
         speakableSelectors={["h1", "h2", ".section-intro", "#sobre-la-edicion"]}
       />
       <SchemaFAQPage
         items={[
           {
             question: "¿Qué tipo de videos editás?",
-            answer: "Edito documentales, spots publicitarios, contenido institucional, reels para redes sociales y programas de televisión. Trabajé con Infobae, LN+, NBA LATAM, Twitch LATAM y Fórmula E, entre otros.",
+            answer: "Edito documentales, spots publicitarios, contenido institucional, reels para redes sociales y programas de televisión. Actualmente trabajo en Infobae y Neewz.ai; antes trabajé con LN+, NBA LATAM, Twitch LATAM y Fórmula E, entre otros.",
           },
           {
             question: "¿Cuántos años de experiencia tenés como editor de video?",
@@ -109,8 +110,26 @@ export function Edicion() {
               Llevo casi veinte años editando para TV, cine y digital.
               <br />
               En ese tiempo trabajé para diversas productoras, para medios como
-              Infobae (donde trabajo actualmente) o LN+, y para marcas como NBA
-              Latam, entre otros.
+              LN+, y para marcas como NBA Latam, entre otros. Actualmente soy
+              editor de video senior en{" "}
+              <a
+                href="https://www.infobae.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                Infobae
+              </a>{" "}
+              y en{" "}
+              <a
+                href="https://neewz.ai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                Neewz.ai
+              </a>
+              .
             </p>
             <p
               style={{

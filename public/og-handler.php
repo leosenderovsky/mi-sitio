@@ -50,7 +50,7 @@ $pages = [
   // ── SUBSECCIONES DE EDICIÓN ───────────────────────────────────────────────
   'audiovisual/edicion/experiencia' => [
     'title'       => 'Experiencia en Edición de Video | Leo Senderovsky',
-    'description' => 'Trayectoria como editor audiovisual senior: Infobae, LN+, NBA LATAM, ESPN, documentales y publicidad. Casi veinte años de trabajo en medios y productoras argentinas.',
+    'description' => 'Trayectoria como editor audiovisual senior: Infobae, Neewz.ai, LN+, NBA LATAM, documentales y publicidad. Casi veinte años de trabajo en medios y productoras argentinas.',
     'image'       => '/assets/img/dibujos/edicion-1024w.webp',
     'img_w'       => 1024, 'img_h' => 572,
   ],
