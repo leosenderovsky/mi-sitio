@@ -859,8 +859,8 @@ export function Home() {
                       className="text-[#19D3FF] hover:underline"
                     >
                       Cactus Cine
-                    </a>{" "}
-                    , Kino Bovio, Film&amp;Co, Estudio
+                    </a>
+                    ,{" "}Kino Bovio, Film&amp;Co, Estudio
                     MW y Digikol, y como freelance para clientes como NBA LATAM, Geek
                     Lounge (promos para Twitch LATAM), Lemos Films (promo de Fórmula E) y{" "}
                     <a
