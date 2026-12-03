@@ -51,14 +51,12 @@ Leo Senderovsky ha escrito extensamente sobre:
 - NBA LATAM (NBA G-League International)
 - CIPPEC
 - Comunidad Or Israel
-- Mi Ópera Prima
-- Biblioide
-- StoryOffice
 - Geek Lounge (promos para Twitch LATAM)
 - Lemos Films (promo de Fórmula E)
 - Kuarzo Content
 - The Content Land
-- Cactus Cine / Egoland (freelance, 2017–2023)
+- Cactus Cine (freelance)
+- Egoland (freelance)
 
 [EMPRESAS EN LAS QUE TRABAJÓ]
 - Neewz.ai (desde octubre 2026, actual)
@@ -69,6 +67,11 @@ Leo Senderovsky ha escrito extensamente sobre:
 - Film & Co (2013–2016)
 - Estudio MW (2012–2013)
 - Digikol (2008–2011)
+
+[PROYECTOS PROPIOS Y DE FORMACIÓN (NO SON CLIENTES)]
+- Mi Ópera Prima (2010–2012): sitio de artículos periodísticos, proyecto propio ya cerrado
+- StoryOffice (2021): prototipo de sitio, proyecto final del curso de Desarrollo web de Coderhouse
+- Biblioide (2021): prototipo de sitio, proyecto final del curso de JavaScript de Coderhouse
 
 [ESTRUCTURA DEL SITIO WEB]
 - / → Inicio (bio, servicios, contacto)
