@@ -860,7 +860,7 @@ export function Home() {
                     >
                       Cactus Cine
                     </a>{" "}
-                    (luego también cliente freelance), Kino Bovio, Film&amp;Co, Estudio
+                    , Kino Bovio, Film&amp;Co, Estudio
                     MW y Digikol, y como freelance para clientes como NBA LATAM, Geek
                     Lounge (promos para Twitch LATAM), Lemos Films (promo de Fórmula E) y{" "}
                     <a
