@@ -860,7 +860,16 @@ export function Home() {
                     >
                       Cactus Cine
                     </a>
-                    ,{" "}Kino Bovio, Film&amp;Co, Estudio
+                    ,{" "}
+                    <a
+                      href="https://kinobovio.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#19D3FF] hover:underline"
+                    >
+                      Kino Bovio
+                    </a>
+                    , Film&amp;Co, Estudio
                     MW y Digikol, y como freelance para clientes como NBA LATAM, Geek
                     Lounge (promos para Twitch LATAM), Lemos Films (promo de Fórmula E) y{" "}
                     <a
