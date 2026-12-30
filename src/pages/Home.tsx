@@ -226,7 +226,7 @@ export function Home() {
                 name: "¿Qué servicios de edición de video ofrecés?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Ofrezco edición de video profesional para documentales, spots publicitarios, institucionales, reels para redes sociales y contenido para medios de comunicación. Actualmente trabajo en Infobae y Neewz.ai; antes trabajé con LN+, NBA LATAM y Twitch LATAM, entre otros.",
+                  text: "Ofrezco edición de video profesional para documentales, spots publicitarios, institucionales, reels para redes sociales y contenido para medios de comunicación. Actualmente trabajo en Infobae; antes trabajé con Neewz.ai, LN+, NBA LATAM y Twitch LATAM, entre otros.",
                 },
               },
               {
@@ -824,7 +824,7 @@ export function Home() {
                     >
                       Infobae
                     </a>{" "}
-                    y{" "}
+                    (mi trabajo actual, desde 2022),{" "}
                     <a
                       href="https://neewz.ai/"
                       target="_blank"
@@ -832,8 +832,8 @@ export function Home() {
                       className="text-[#19D3FF] hover:underline"
                     >
                       Neewz.ai
-                    </a>{" "}
-                    (mis dos trabajos actuales),{" "}
+                    </a>
+                    ,{" "}
                     <a
                       href="https://www.lanacion.com.ar"
                       target="_blank"

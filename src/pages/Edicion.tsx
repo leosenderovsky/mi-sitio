@@ -51,14 +51,14 @@ export function Edicion() {
         name="Edición de Video — Portfolio | Leo Senderovsky"
         description="Portfolio de edición de video de Leo Senderovsky. Editor audiovisual senior con casi veinte años de experiencia en documentales, spots y contenido para Infobae, LN+ y NBA LATAM."
         url="https://leosenderovsky.com.ar/audiovisual/edicion"
-        dateModified="2026-12-02"
+        dateModified="2026-12-31"
         speakableSelectors={["h1", "h2", ".section-intro", "#sobre-la-edicion"]}
       />
       <SchemaFAQPage
         items={[
           {
             question: "¿Qué tipo de videos editás?",
-            answer: "Edito documentales, spots publicitarios, contenido institucional, reels para redes sociales y programas de televisión. Actualmente trabajo en Infobae y Neewz.ai; antes trabajé con LN+, NBA LATAM, Twitch LATAM y Fórmula E, entre otros.",
+            answer: "Edito documentales, spots publicitarios, contenido institucional, reels para redes sociales y programas de televisión. Actualmente trabajo en Infobae; antes trabajé con Neewz.ai, LN+, NBA LATAM, Twitch LATAM y Fórmula E, entre otros.",
           },
           {
             question: "¿Cuántos años de experiencia tenés como editor de video?",
@@ -119,17 +119,8 @@ export function Edicion() {
                 className="underline"
               >
                 Infobae
-              </a>{" "}
-              y en{" "}
-              <a
-                href="https://neewz.ai/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline"
-              >
-                Neewz.ai
               </a>
-              .
+              , desde 2022.
             </p>
             <p
               style={{

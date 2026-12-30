@@ -3,17 +3,17 @@ import type { ExperienceItem } from '../types';
 export const experienciaEdicion: ExperienceItem[] = [
   {
     id: "exp-1",
-    logo: "/assets/img/logos/experiencia/neewz-ai.webp",
-    title: "Neewz.ai",
-    period: "Octubre 2026 – Actualmente",
-    description: "Editor de video senior, a cargo de reels para los sitios de noticias y contenidos vinculados a la agencia."
-  },
-  {
-    id: "exp-2",
     logo: "/assets/img/logos/experiencia/infobae.webp",
     title: "INFOBAE",
     period: "Febrero 2022 – Actualmente",
     description: "Editor de video senior, a cargo de piezas documentales, videos de In.house para clientes y formatos web para el sitio de noticias Infobae y sus redes sociales."
+  },
+  {
+    id: "exp-2",
+    logo: "/assets/img/logos/experiencia/neewz-ai.webp",
+    title: "Neewz.ai",
+    period: "Octubre 2026 – Diciembre 2026",
+    description: "Editor de video senior, a cargo de reels para los sitios de noticias y contenidos vinculados a la agencia."
   },
   {
     id: "exp-3",

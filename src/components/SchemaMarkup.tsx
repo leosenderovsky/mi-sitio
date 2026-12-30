@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 // Usarlo en App.tsx o en el layout raíz
 
 export function SchemaGlobal() {
-  const dateModified = "2026-12-02";
+  const dateModified = "2026-12-31";
 
   const person = {
     "@context": "https://schema.org",
@@ -90,11 +90,6 @@ export function SchemaGlobal() {
         "@type": "Organization",
         name: "Infobae",
         url: "https://www.infobae.com",
-      },
-      {
-        "@type": "Organization",
-        name: "Neewz.ai",
-        url: "https://neewz.ai/",
       },
     ],
   };
